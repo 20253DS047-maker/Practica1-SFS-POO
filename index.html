@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practica 1 SFS</title>
+    <link rel="stylesheet" href="style.css">
+    <body>
+        <div class="xy">
+        <form action="procesar.html" method="POST">
+        </form>
+        <label for="usuario">Nombre de usuario: (5-15 caracteres):</label>
+        <input type="text"  id="usuario" name="usuario" required minlegth="5" maxlength="15">
+
+        <label for="edad">Edad(Rango permitido de 18 a 99 años):</label>
+        <input type="number" class="xy" id="edad" name="edad" required min="18" max="99">
+
+        <label for="pais">Pais de residencia:</label>
+        <select id="pais" name="pais" required>
+            <option value="">Selecciona un pais...</option>
+            <option value="MX">México</option>
+            <option value="CO">Colombia</option>
+            <option value="AR">Argentina</option>
+        </select>
+        <p>Tipo de cuenta:</p>
+        <input type="radio" class="xy" id="cuenta_personal" name="tipo_cuenta" value="personal" required>
+        <label for="cuenta_personal">Personal</label>
+        
+        <input type="radio" class="xy" id="cuenta_empresa" name="tipo_cuenta" value="empresa" required>
+        <label for="cuenta_empresa">Empresa</label>
+
+        <input type="checkbox" class="xy" id="terminos" name="terminos" required>
+        <label for="terminos">Acepto los términos y condiciones de la plataforma</label>
+
+        <label for="comentarios">Comentarios o sugerencias (max. 200 caracteres):</label>
+        <textarea id="comentarios" name="comentarios" maxlength="200"></textarea> 
+
+        <button type="submit">Enviar formulario</button>
+
+    </body>
+</html>

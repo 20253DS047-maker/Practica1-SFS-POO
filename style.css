@@ -1,0 +1,29 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+
+}
+
+.xy {
+    border: 2px solid #ccc;
+
+}
+.xy:user-valid{
+    border: 2px  solid rgb(16, 243, 16);
+ }
+
+ .xy:user-invalid{
+    border: 2px solid rgb(255, 34, 34);
+ }
+
+ #pais:valid {
+    border: 2px solid rgb(16, 243, 16);
+ }
+
+ .usuario:user-invalid{
+    border: 2px solid rgb(255, 34, 34);
+ }
+ .usuario:user-valid{
+    border: 2px  solid rgb(16, 243, 16);
+ }
