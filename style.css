@@ -20,10 +20,3 @@ body {
  #pais:valid {
     border: 2px solid rgb(16, 243, 16);
  }
-
- .usuario:user-invalid{
-    border: 2px solid rgb(255, 34, 34);
- }
- .usuario:user-valid{
-    border: 2px  solid rgb(16, 243, 16);
- }
